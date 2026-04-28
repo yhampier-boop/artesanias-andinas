@@ -24,7 +24,7 @@ class AddStudentScreen extends StatefulWidget {
 class _AddStudentScreenState extends State<AddStudentScreen> {
   // ✅ CORRECTO: GlobalKey declarada como variable de instancia (fuera del build)
   final _formKey = GlobalKey<FormState>();
-
+  
   // Controllers para capturar el texto de cada campo
   final _nameController = TextEditingController();
   final _idController = TextEditingController();
